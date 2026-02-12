@@ -1,0 +1,30 @@
+/*!*************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[12].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[12].use[3]!./app/globals.css ***!
+  \*************************************************************************************************************************************************************************************************************************************************************/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  color: white;
+  background: black;
+  overflow-x: hidden;
+}
+
+/* Animated glow background */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -50%;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(99,102,241,0.25), transparent 40%),
+    radial-gradient(circle at 80% 0%, rgba(168,85,247,0.2), transparent 40%),
+    radial-gradient(circle at 50% 80%, rgba(56,189,248,0.15), transparent 40%);
+  animation: float 18s ease-in-out infinite;
+  z-index: -1;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0px) }
+  50% { transform: translateY(-40px) }
+}
